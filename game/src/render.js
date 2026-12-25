@@ -215,6 +215,7 @@ export function createRenderer(canvas, world) {
   }
 
   function drawHud(st, interactLabel) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
     const s = Math.min(canvas.width / VIEW.width, canvas.height / VIEW.height);
     ctx.save(); ctx.scale(s, s);
     bar(16, 16, 220, 18, st.player.hp / PLAYER.maxHp, PALETTE.hp);
@@ -245,13 +246,14 @@ export function createRenderer(canvas, world) {
   }
 
   function panel(title, lines, prompt) {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
     const s = Math.min(canvas.width / VIEW.width, canvas.height / VIEW.height);
     ctx.save(); ctx.scale(s, s);
     ctx.fillStyle = PALETTE.panel; ctx.fillRect(290, 130, 700, 150 + lines.length * 30);
     ctx.strokeStyle = PALETTE.gold; ctx.lineWidth = 2; ctx.strokeRect(290, 130, 700, 150 + lines.length * 30);
     text(title, VIEW.width / 2, 200, 44, PALETTE.gold, 'center', 'bold');
     lines.forEach((ln, i) => text(ln, VIEW.width / 2, 250 + i * 30, 18, PALETTE.text, 'center'));
-    text(prompt, VIEW.width / 2, 250 + lines.length * 30 + 40, 18, PALETTE.gold, 'center', 'bold');
+    text(prompt, VIEW.width / 2, 240 + lines.length * 30, 18, PALETTE.gold, 'center', 'bold');
     ctx.restore();
   }
 

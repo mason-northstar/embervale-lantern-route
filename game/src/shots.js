@@ -21,8 +21,8 @@ export function stageShot(name, world) {
   if (name === 'play') {
     // Mid-quest on foot by Mirror Lake: 3 embers lit, heading for the ruins.
     st.questStep = 4; st.embers = 4; st.coins = 30;
-    st.player.x = 2150; st.player.y = 950; st.player.dirX = 1; st.player.dirY = 0.3;
-    st.wolves[0].x = 2280; st.wolves[0].y = 1010;
+    st.player.x = 2180; st.player.y = 1200; st.player.dirX = 0.7; st.player.dirY = -0.7;
+    st.wolves[0].x = 2350; st.wolves[0].y = 1300;
     st.dayTime = 0.35;
     return { screen: SCREEN_PLAY, best: 4 };
   }

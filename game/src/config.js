@@ -25,7 +25,7 @@ export const QUEST = [
   { id: 'elder', name: 'Talk to Elder Mara', place: 'Emberbrook Village', x: 560, y: 1180, kind: 'talk' },
   { id: 'mill', name: 'Light the Mill Ember', place: 'Old Windmill', x: 380, y: 640, kind: 'ember' },
   { id: 'pine', name: 'Light the Pinewood Ember', place: 'Pinewood Shrine', x: 980, y: 420, kind: 'ember' },
-  { id: 'lake', name: 'Light the Mirror Lake Ember', place: 'Mirror Lake', x: 2380, y: 760, kind: 'ember' },
+  { id: 'lake', name: 'Light the Mirror Lake Ember', place: 'Mirror Lake', x: 2400, y: 1300, kind: 'ember' },
   { id: 'ruins', name: 'Light the Sunken Ruins Ember', place: 'Sunken Ruins', x: 1780, y: 1760, kind: 'ember' },
   { id: 'dunes', name: 'Light the Dune Ember', place: 'Sunken Dunes', x: 3100, y: 2050, kind: 'ember' },
   { id: 'snow', name: 'Light the Snowfield Ember', place: 'Snowfield Shrine', x: 2960, y: 380, kind: 'ember' },
@@ -49,7 +49,7 @@ export const LANDMARKS = [
 export const NPCS = [
   { name: 'Elder Mara', x: 520, y: 1140, color: '#e8b4d8', line: 'The beacon went dark. Carry the lantern embers along the old route — mill, pinewood, lake, ruins, snowfield — and light Southlight again.' },
   { name: 'Miller Bram', x: 430, y: 690, color: '#d8c49a', line: 'The mill still turns. Take the Mill Ember, and mind the wolves in the pines.' },
-  { name: 'Fisher Nia', x: 2260, y: 900, color: '#9ad8e8', line: 'The lake is calm today. The ember shrine stands on the far shore, past the old bridge.' },
+  { name: 'Fisher Nia', x: 2220, y: 1250, color: '#9ad8e8', line: 'The lake is calm today. The ember shrine stands on the south shore, past the old bridge.' },
   { name: 'Keeper Odo', x: 1720, y: 1700, color: '#c9c9c9', line: 'These stones remember every lantern. The ruins ember burns cold — warm your hands at the campfire first.' },
   { name: 'Hermit Sable', x: 2900, y: 450, color: '#b8c8ff', line: 'Snow keeps the last ember. Take my horse from the village stable if your legs grow tired.' },
 ];
