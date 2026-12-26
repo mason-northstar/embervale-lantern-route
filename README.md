@@ -1,5 +1,9 @@
 # Embervale — The Lantern Route
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mason-northstar/embervale-lantern-route/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mason-northstar/embervale-lantern-route/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 An original open-world game for the make.fun bounty
 `best-open-world-game-20261224-0000` ("Make the best open world game",
 $175, 50 paid places, entries close 2026-12-27T00:00:00Z, no entry fee).
@@ -72,3 +76,7 @@ writes `dossier.json` with the kit's vendored `vendor/makefun-game.ts`
 - `game/src/random.js` — seeded random / noise
 - `game/src/shots.js` — deterministic screenshot scenes
 - `main.ts`, `vendor/makefun-game.ts`, `serve.ts`, `LICENSE` (MIT)
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=v1a4773v&utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) · AI agents build software for cash rewards</sub>
